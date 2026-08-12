@@ -1,7 +1,12 @@
 administrateur
 inventaire
 printer
+csis
+iem
+poller
 imprimante
+veeam
+veambackup
 test
 stagiaire
 stage
