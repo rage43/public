@@ -2,6 +2,10 @@ administrateur
 inventaire
 printer
 csis
+dicomdaemon
+daemon
+admintest
+dicom
 iem
 poller
 imprimante
@@ -46,6 +50,7 @@ logistique
 magasin
 planning
 bureau.etudes
+bureauetudes
 marketing
 sav
 atelier
