@@ -3,6 +3,8 @@ inventaire
 printer
 csis
 dicomdaemon
+wdadmin
+wduser
 daemon
 admintest
 dicom
