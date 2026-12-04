@@ -18,8 +18,13 @@ stagiaire
 stage
 admin
 sage
+adminX3
+Salles
+adm_sageX3
 dev
 contrat
+backup.poste
+scan
 externe
 dpc
 telemaintenance
