@@ -4,7 +4,13 @@ printer
 csis
 dicomdaemon
 wdadmin
+taskdev
+synchro-contacts
+rsa
 wduser
+atmp
+CopyBorne
+adminveeam
 daemon
 admintest
 dicom
