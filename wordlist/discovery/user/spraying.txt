@@ -1,6 +1,9 @@
 administrateur
 inventaire
 printer
+admindsi
+aures
+aure
 csis
 dicomdaemon
 wdadmin
